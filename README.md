@@ -27,7 +27,7 @@ Technology gives me the opportunity to combine problem-solving with creativity. 
 
 My GitHub is a growing collection of hands-on projects that reflects my curiosity, dedication, and progress as an aspiring IT and cybersecurity professional. I'm excited to continue building my skills and turn my passion for technology into a meaningful career.
 
-🌷 Always learning. Always growing. Always curious.
+🌷 *Always learning. Always growing. Always curious.*
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=KelliSnowden&label=Profile%20Views&color=D8B7C3&style=for-the-badge" />
