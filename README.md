@@ -51,6 +51,13 @@ IT gives me the opportunity to combine problem-solving with creativity. Whether 
 
 ---
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Quicksand&duration=6000&pause=2000&color=D8B7C3&width=435&lines=Certifications+%26+Professional+Development+%F0%9F%93%9C)](https://git.io/typing-svg)
+
+![CompTIA A+ Core 1](https://img.shields.io/badge/CompTIA_A%2B_Core_1-Passed-C48BA0?style=for-the-badge)
+![CompTIA A+ Core 2](https://img.shields.io/badge/CompTIA_A%2B_Core_2-In_Progress-C48BA0?style=for-the-badge)
+
+---
+
 <div align="left">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=20&pause=1000&color=D8B7C3&width=435&lines=Currently+Learning+%F0%9F%93%9A" alt="Currently Learning" />
