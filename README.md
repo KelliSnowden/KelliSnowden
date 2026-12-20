@@ -5,24 +5,23 @@
 
 ---
 
-<div align="left">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=20&pause=1000&color=D8B7C3&width=435&lines=%F0%9F%8C%B8+About+Me+%F0%9F%8C%B8" alt="About Me" />
-  </a>
-</div>
+## 🌸 Let Me Introduce Myself
 
-✨ Hello & Welcome! ✨
+I'm a technology enthusiast pursuing a career in IT and cybersecurity, with a passion for problem-solving, continuous learning, and hands-on technical exploration.
 
-I'm Kelli - it's nice to meet you! 😊
+I bring over 10 years of experience in the healthcare industry, where I've developed strong communication, troubleshooting, documentation, and teamwork skills that complement my technical education.
 
-I am following my passion for technology and pursuing a career in IT and cybersecurity.
-I bring over 10 years of experience in the healthcare industry, where I've developed strong problem-solving, communication, documentation, and teamwork skills that support my transition into IT.
+I earned my Associate of Science in Information Technology and am currently pursuing a Bachelor's degree in Cybersecurity and Information Assurance at Western Governors University. I've successfully passed CompTIA A+ Core 1 and am actively preparing for Core 2 while continuing to pursue industry-recognized certifications through my degree program.
 
-I recently earned my Associate of Science in Information Technology and am currently pursuing a Bachelor's degree in Cybersecurity and Information Assurance. Alongside my studies, I am preparing for industry leading certifications while building hands-on experience through home lab projects and technical documentation.
+Outside my coursework, I enjoy building and documenting IT home labs, configuring virtual environments, working with Active Directory, troubleshooting network connectivity issues, and exploring cybersecurity concepts.
 
-***What got me interested in IT***❔
+### 💭 *What got me interested in IT?*
 
-IT gives me the opportunity to combine problem-solving with creativity. Whether I'm designing a home lab, building a GitHub portfolio, or finding new ways to organize and present information, I enjoy being able to express my creative side while continuously learning new technologies. IT is a field that challenges me to think critically, but also gives me the freedom to create, build, and innovate.
+Technology gives me the opportunity to combine problem-solving with creativity. I enjoy understanding how things work, challenging myself to learn something new, and finding solutions to technical problems.
+
+My GitHub is a growing collection of hands-on projects that reflects my curiosity, dedication, and progress as an aspiring IT and cybersecurity professional. I'm excited to continue building my skills and turn my passion for technology into a meaningful career.
+
+🌷 Always learning. Always growing. Always curious.
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=KelliSnowden&label=Profile%20Views&color=D8B7C3&style=for-the-badge" />
@@ -50,18 +49,14 @@ IT gives me the opportunity to combine problem-solving with creativity. Whether 
 
 ---
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Quicksand&duration=6000&pause=2000&color=D8B7C3&width=435&lines=Certifications+%26+Professional+Development+%F0%9F%93%9C)](https://git.io/typing-svg)
+## 🌸 Certifications & Professional Development
 
 ![CompTIA A+ Core 1](https://img.shields.io/badge/CompTIA_A%2B_Core_1-Passed-C48BA0?style=for-the-badge)
 ![CompTIA A+ Core 2](https://img.shields.io/badge/CompTIA_A%2B_Core_2-In_Progress-C48BA0?style=for-the-badge)
 
 ---
 
-<div align="left">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=20&pause=1000&color=D8B7C3&width=435&lines=Currently+Learning+%F0%9F%93%9A" alt="Currently Learning" />
-  </a>
-</div>
+## 🌸 Currently Learning
 
 🔐 *Network Security*
 
