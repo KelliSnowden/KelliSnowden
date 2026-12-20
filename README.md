@@ -107,14 +107,7 @@ My GitHub is a growing collection of hands-on projects that reflects my curiosit
 
 ![Virtual Networking](https://img.shields.io/badge/Virtual_Networking-F8D7E6?style=for-the-badge&logoColor=black)
 
-<div align="left">
-  <a href="https://git.io/typing-svg">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=14&pause=1000&color=D8B7C3&width=435&lines=Technologies+%F0%9F%9B%A0%EF%B8%8F"
-      alt="Technologies"
-    />
-  </a>
-</div>
+## 🌸 Technologies
 
 ![GitHub](https://img.shields.io/badge/GitHub-F8D7E6?style=for-the-badge&logo=github&logoColor=black)
 
@@ -134,9 +127,7 @@ My GitHub is a growing collection of hands-on projects that reflects my curiosit
 
 ---
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=20&pause=1000&color=D8B7C3&width=435&lines=Featured+Labs+%F0%9F%92%BE" alt="Featured Labs" />
-</a>
+## 🌸 Featured Labs
 
 ### 🎫 [Help Desk Ticketing System Lab](https://github.com/KelliSnowden/IT-Home-Lab/tree/main/Help-Desk-Ticketing-System-Lab)
 *Built and managed support tickets using osTicket.*
@@ -152,9 +143,7 @@ My GitHub is a growing collection of hands-on projects that reflects my curiosit
 
 ---
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=20&pause=1000&color=D8B7C3&width=435&lines=2026+Goals+%E2%9C%94%EF%B8%8F" alt="2026 Goals" />
-</a>
+## 🌸 Goals
 
 - ✅ ~~Earn Associate Degree in Information Technology~~
 - ✅ ~~Begin Cybersecurity Bachelor's Degree~~
