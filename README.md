@@ -7,6 +7,10 @@
 
 ## 🌸 Let Me Introduce Myself
 
+✨ Hello & Welcome! ✨
+
+I'm Kelli — it's nice to meet you! 😊
+
 I'm a technology enthusiast pursuing a career in IT and cybersecurity, with a passion for problem-solving, continuous learning, and hands-on technical exploration.
 
 I bring over 10 years of experience in the healthcare industry, where I've developed strong communication, troubleshooting, documentation, and teamwork skills that complement my technical education.
