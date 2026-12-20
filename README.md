@@ -98,8 +98,6 @@ IT gives me the opportunity to combine problem-solving with creativity. Whether 
   <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=14&pause=1000&color=D8B7C3&width=435&lines=Networking+%26+Security+%F0%9F%94%90" alt="Networking & Security" />
 </a>
 
-![CompTIA A+ Core 1](https://img.shields.io/badge/CompTIA_A%2B_Core_1-Passed-C48BA0?style=for-the-badge)
-![CompTIA A+ Core 2](https://img.shields.io/badge/CompTIA_A%2B_Core_2-In_Progress-C48BA0?style=for-the-badge)
 
 ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-F8D7E6?style=for-the-badge&logoColor=black)
 
