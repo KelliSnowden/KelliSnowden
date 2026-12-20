@@ -19,6 +19,8 @@ I earned my Associate of Science in Information Technology and am currently purs
 
 Outside my coursework, I enjoy building and documenting IT home labs, configuring virtual environments, working with Active Directory, troubleshooting network connectivity issues, and exploring cybersecurity concepts.
 
+I hope to inspire and encourage other women to explore opportunities in the technology industry. I believe that curiosity, creativity, and determination have no gender, and that everyone deserves the opportunity to pursue their passion for technology.
+
 ### 💭 *What got me interested in IT?*
 
 Technology gives me the opportunity to combine problem-solving with creativity. I enjoy understanding how things work, challenging myself to learn something new, and finding solutions to technical problems.
@@ -78,11 +80,7 @@ My GitHub is a growing collection of hands-on projects that reflects my curiosit
 
 ---
 
-<div align="left">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=22&pause=1000&color=D8B7C3&width=435&lines=Technical+Skills+%F0%9F%92%AA%F0%9F%8F%BC" alt="Technical Skills" />
-  </a>
-</div>
+## 🌸 Technical Skills
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=14&pause=1000&color=D8B7C3&width=435&lines=Operating+Systems+%F0%9F%96%A5%EF%B8%8F" alt="Operating Systems" />
